@@ -1,0 +1,34 @@
+# Unreal Engine - generated & caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Script/
+
+# Build outputs (keep Build/*.ini if any)
+Build/*
+!Build/*.ini
+Windows/
+WindowsNoEditor/
+Packaged/
+
+# IDEs
+.vs/
+.idea/
+*.sln
+*.slnx
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+*.opendb
+*.xcodeproj
+*.xcworkspace
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

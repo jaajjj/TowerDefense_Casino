@@ -1,0 +1,40 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "TowerDefense",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "BeziPCG",
+			"Enabled": false
+		},
+		{
+			"Name": "BeziNiagara",
+			"Enabled": false
+		},
+		{
+			"Name": "BeziSidekickUnreal",
+			"Enabled": false
+		}
+	],
+	"AdditionalPluginDirectories": [
+		"BeziPlugins"
+	]
+}
