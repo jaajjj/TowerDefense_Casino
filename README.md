@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/Data_Assets-B8860B?style=flat-square" alt="Data Assets" />
 <img src="https://img.shields.io/badge/UQAC-2026-C2185B?style=flat-square" alt="UQAC 2026" />
 
-[Le projet](#le-projet) &nbsp;|&nbsp; [Les tours](#les-tours) &nbsp;|&nbsp; [Aperçu](#aperçu) &nbsp;|&nbsp; [Sous le capot](#sous-le-capot) &nbsp;|&nbsp; [Jouer](#jouer)
+[Le projet](#le-projet) &nbsp;|&nbsp; [Les tours](#les-tours) &nbsp;|&nbsp; [Aperçu](#aperçu) &nbsp;|&nbsp; [Jouer](#jouer)
 
 </div>
 
@@ -100,41 +100,6 @@ Elle tire des boules de chewing-gum en continu sur l'ennemi le plus proche. Util
 </table>
 
 Quatre types d'ennemis (petit, moyen, gros et rare) arrivent par trois portails. Chacun a ses PV, sa vitesse, ses dégâts au casino et sa récompense en jetons.
-
-## Sous le capot
-
-<details>
-<summary><b>Les Data Assets</b></summary>
-<br>
-
-```
-UTowerDataAsset                coût, dégâts, portée, cadence, bonus par niveau, sons
- ├─ USlotTowerDataAsset        % de Paire et de Triplet, multiplicateurs, projectiles
- ├─ URouletteTowerDataAsset    % de Vert, rayon de la zone
- └─ UGumballTowerDataAsset     projectile chewing-gum
-UEnemyDataAsset                PV, vitesse, dégâts au casino, récompense
-DT_Wave  (FWaveConfig)         ennemis, portail, délais, temps entre les vagues
-```
-
-</details>
-
-<details>
-<summary><b>Architecture</b></summary>
-<br>
-
-- `ATowerBase` est une classe abstraite : ciblage, cooldown, niveaux, aperçu de placement. Chaque tour ne redéfinit que `ExecuterAttaque()`.
-- `AWaveManager` lit la Data Table, enchaîne vagues et entractes, et prévient le HUD par des delegates.
-- `AGameMode_TD` gère les jetons, les PV du casino, la victoire et la défaite.
-
-</details>
-
-<details>
-<summary><b>Stack technique</b></summary>
-<br>
-
-Unreal Engine 5.8 | C++ et Blueprints | Primary Data Assets, Data Tables | UMG | Niagara | Git LFS
-
-</details>
 
 ## Jouer
 
