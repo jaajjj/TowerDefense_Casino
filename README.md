@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/media/tower_menu.png" width="100%" alt="Écran titre de Gamble TD" />
-
 # Gamble TD
 
 **Un tower defense où chaque tour est une machine de casino. Chaque tir est un pari.**
