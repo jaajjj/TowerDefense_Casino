@@ -1,6 +1,8 @@
-<h1 align="center">🎰 Tower Defense Casino</h1>
+<h1 align="center">🎰 Gamble TD</h1>
 
-<!-- Logo / bannière : remplacer par une image du jeu -->
+<p align="center">
+  <img src="docs/media/tower_menu.png" width="700" alt="Menu principal de Gamble TD" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5" />
@@ -17,7 +19,7 @@
 
 ## Contexte du Projet
 
-**Tower Defense Casino** est un projet réalisé sous **Unreal Engine 5** en **C++**.
+**Gamble TD** est un tower defense réalisé sous **Unreal Engine 5** en **C++** à l'**UQAC** (2026).
 
 🎯 **Objectif du projet :** créer un tower defense complet dont tout l'équilibrage (tours, ennemis, vagues) est piloté par des **Data Assets** et une **Data Table**, sans toucher au code.
 
@@ -56,7 +58,18 @@ Mais ici, rien n'est garanti : vos tours **tirent au sort** leurs dégâts. 🎲
 
 ## Aperçu
 
-<!-- Ajouter ici des captures d'écran ou un GIF du jeu -->
+<p align="center">
+  <img src="docs/media/tower_2_vague.gif" width="700" alt="Une vague en cours" />
+  <br>
+  <i>Une vague de MiniBoss face aux machines à sous, roulettes et distributeurs</i>
+</p>
+
+<p align="center">
+  <img src="docs/media/tower_1_placement.gif" width="420" alt="Placement d'une tour" />
+  <img src="docs/media/tower_3_roulette.gif" width="420" alt="Tour Roulette" />
+  <br>
+  <i>Placement d'une tour avec sa portée · Menu et attaque de la tour Roulette</i>
+</p>
 
 ---
 
