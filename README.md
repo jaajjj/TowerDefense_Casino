@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/Data_Assets-B8860B?style=flat-square" alt="Data Assets" />
 <img src="https://img.shields.io/badge/UQAC-2026-C2185B?style=flat-square" alt="UQAC 2026" />
 
-[Le projet](#le-projet) &nbsp;·&nbsp; [Les tours](#les-tours) &nbsp;·&nbsp; [Aperçu](#aperçu) &nbsp;·&nbsp; [Sous le capot](#sous-le-capot) &nbsp;·&nbsp; [Jouer](#jouer)
+[Le projet](#le-projet) &nbsp;|&nbsp; [Les tours](#les-tours) &nbsp;|&nbsp; [Aperçu](#aperçu) &nbsp;|&nbsp; [Sous le capot](#sous-le-capot) &nbsp;|&nbsp; [Jouer](#jouer)
 
 </div>
 
@@ -132,7 +132,7 @@ DT_Wave  (FWaveConfig)         ennemis, portail, délais, temps entre les vagues
 <summary><b>Stack technique</b></summary>
 <br>
 
-Unreal Engine 5.8 · C++ et Blueprints · Primary Data Assets, Data Tables · UMG · Niagara · Git LFS
+Unreal Engine 5.8 | C++ et Blueprints | Primary Data Assets, Data Tables | UMG | Niagara | Git LFS
 
 </details>
 
@@ -143,5 +143,5 @@ Le jeu sera bientôt disponible sur itch.io.
 <br>
 
 <div align="center">
-<sub>Sami Hajadi · UQAC 2026</sub>
+<sub>Sami Hajadi | UQAC 2026</sub>
 </div>
