@@ -1,114 +1,23 @@
-<div align="center">
-
 # Gamble TD
 
-**Un tower defense où chaque tour est une machine de casino. Chaque tir est un pari.**
+Un tower defense sur le thème du casino, que j'ai fait sous Unreal Engine 5 en C++ pour un cours à l'UQAC (2026).
 
-<img src="https://img.shields.io/badge/Unreal_Engine-5.8-B8860B?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine 5.8" />
-<img src="https://img.shields.io/badge/C++-B8860B?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Data_Assets-B8860B?style=flat-square" alt="Data Assets" />
-<img src="https://img.shields.io/badge/UQAC-2026-C2185B?style=flat-square" alt="UQAC 2026" />
+<img src="docs/media/tower_2_vague.gif" width="640" alt="Une vague de MiniBoss face aux tours" />
 
-[Le projet](#le-projet) &nbsp;|&nbsp; [Les tours](#les-tours) &nbsp;|&nbsp; [Aperçu](#aperçu) &nbsp;|&nbsp; [Jouer](#jouer)
+Des champignons et des crapauds sortent de trois portails et avancent vers le casino. On place des tours le long du chemin, chaque ennemi tué rapporte des jetons, et ces jetons servent à acheter, améliorer (jusqu'au niveau 5) ou revendre les tours. Si trop d'ennemis arrivent au casino, la partie est perdue.
 
-</div>
-
-<br>
-
-## Le projet
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Objectif**
-
-Créer un tower defense complet dont tout l'équilibrage passe par des Data Assets et une Data Table : tours, ennemis et vagues se règlent dans l'éditeur, sans toucher au code.
-
-</td>
-<td width="50%" valign="top">
-
-**Ma touche**
-
-Le thème du casino, jusque dans les mécaniques. Les tours sont des machines à sous et des roulettes, et leurs dégâts dépendent du hasard. On ne sait jamais si le prochain tir sera un jackpot.
-
-</td>
-</tr>
-</table>
-
-Des vagues de champignons et de crapauds avancent vers le casino. On place ses tours le long du chemin, on gagne des jetons à chaque ennemi éliminé, et on les réinvestit pour améliorer ses tours jusqu'au niveau 5. Si trop d'ennemis atteignent le casino, la partie est perdue.
+La consigne du TP était que tout l'équilibrage passe par des Data Assets et une Data Table. Les stats des tours, des ennemis et des vagues se modifient donc dans l'éditeur, sans recompiler.
 
 ## Les tours
 
-<table>
-<tr>
-<th width="33%">Machine à sous</th>
-<th width="33%">Roulette</th>
-<th width="33%">Distributeur</th>
-</tr>
-<tr>
-<td valign="top">
+J'ai voulu que le hasard joue sur les dégâts, comme au casino.
 
-À chaque tir, les trois rouleaux tournent.
+| Machine à sous | Roulette | Distributeur |
+|---|---|---|
+| Trois rouleaux tournent à chaque tir. Rien donne x1, une paire x2, trois identiques x4. Les niveaux augmentent les chances de paire et de triplet. | On choisit rouge ou noir, puis la roue frappe toute la zone. Gagné x1,5, perdu x0,5, vert x5. | Pas de hasard. Elle tire des boules de chewing-gum en continu sur l'ennemi le plus proche. |
 
-Rien : dégâts x1<br>
-Paire : dégâts x2<br>
-**Triplet : dégâts x4**
+<img src="docs/media/tower_1_placement.gif" width="420" alt="Placement d'une tour" /> <img src="docs/media/tower_3_roulette.gif" width="420" alt="Tour Roulette" />
 
-Chaque niveau augmente les chances de Paire et de Triplet.
+Il y a quatre types d'ennemis (petit, moyen, gros et rare) avec chacun leurs PV, leur vitesse, leurs dégâts et leur récompense, plus un MiniBoss.
 
-</td>
-<td valign="top">
-
-Le joueur parie sur **Rouge** ou **Noir**, puis la roue tourne et frappe toute la zone.
-
-Pari gagné : x1,5<br>
-Pari perdu : x0,5<br>
-**Vert : x5**
-
-</td>
-<td valign="top">
-
-La tour fiable, sans hasard.
-
-Elle tire des boules de chewing-gum en continu sur l'ennemi le plus proche. Utile pour tenir la ligne entre deux mauvais tirages.
-
-</td>
-</tr>
-</table>
-
-## Aperçu
-
-<div align="center">
-<img src="docs/media/tower_2_vague.gif" width="100%" alt="Vague de MiniBoss" />
-<sub>Une vague de MiniBoss face aux machines à sous, aux roulettes et aux distributeurs.</sub>
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="50%"><img src="docs/media/tower_1_placement.gif" width="100%" alt="Placement d'une tour" /></td>
-<td width="50%"><img src="docs/media/tower_3_roulette.gif" width="100%" alt="Tour Roulette" /></td>
-</tr>
-<tr>
-<td align="center"><sub>Placement d'une tour, avec sa portée affichée.</sub></td>
-<td align="center"><sub>Menu de la tour Roulette et attaque de zone.</sub></td>
-</tr>
-</table>
-
-Quatre types d'ennemis (petit, moyen, gros et rare) arrivent par trois portails. Chacun a ses PV, sa vitesse, ses dégâts au casino et sa récompense en jetons.
-
-## Jouer
-
-Le jeu est disponible gratuitement sur itch.io, en version Windows.
-
-<div align="center">
-<a href="https://imas-01.itch.io/gamble-td"><img src="https://img.shields.io/badge/itch.io-Jouer_gratuitement-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Jouer sur itch.io" /></a>
-</div>
-
-<br>
-
-<div align="center">
-<sub>Sami Hajadi | UQAC 2026</sub>
-</div>
+Pour y jouer, la version Windows se télécharge sur https://imas-01.itch.io/gamble-td
